@@ -1,5 +1,7 @@
 # AI-Powered Blogging Platform
 
+🚀 Live Demo: [https://ai-blog-platform-lac.vercel.app/](https://ai-blog-platform-lac.vercel.app/)
+
 A modern full-stack blogging platform built using the MERN stack with AI-assisted content generation and a responsive user experience.
 
 ## 🚀 Tech Stack
